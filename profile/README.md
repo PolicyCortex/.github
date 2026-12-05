@@ -64,6 +64,14 @@ ledger.json: sha3Chain head digest and counts match
 Exit code: 0
 ```
 
+### Marketplaces, AI Connectors & Public Sample Package
+
+- **Public Sample ATO & eMASS Package:** [policycortex.com/sample-package](https://policycortex.com/sample-package)
+- **Official MCP Server (Claude, ChatGPT, Cursor, Bedrock):** [PolicyCortex/policycortex-mcp](https://github.com/PolicyCortex/policycortex-mcp) (`https://api.policycortex.com/mcp`, verified in `registry.modelcontextprotocol.io` as `com.policycortex/evidence-review`)
+- **Microsoft Marketplace:** [PolicyCortex on Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/saas/pcg.policycortex-saas?tab=overview)
+- **AWS Builder Center:** [PolicyCortex on AWS Builder Center](https://builder.aws.com/content/3AedBqq7DChSK8JyDmuOwS0OnWJ/aideas-policycortex)
+- **G2 Product Profile:** [PolicyCortex on G2](https://www.g2.com/products/policycortex/reviews)
+
 ### Security & Access
 
 Because PolicyCortex is built for regulated cloud boundaries and federal authorization workflows, open public self-registration is intentionally disabled. Architecture walkthroughs and read-only evaluations are provisioned directly via **[policycortex.com](https://policycortex.com)** (response within one business day).
